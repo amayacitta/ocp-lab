@@ -17,3 +17,10 @@ kubernetes-mcp-server:
       - "mcp-server.apps.rhocp01.aclab.uk"
     tls:
       secretName: mcp-server-tls-secret
+
+  rbac:
+    extraClusterRoleBindings:
+      - name: use-view-role
+        roleRef:
+          name: view
+          external: true
