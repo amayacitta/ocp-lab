@@ -12,6 +12,9 @@ kubernetes-mcp-server:
   service:
     targetPort: oauth
 
+  config:
+    disable_localhost_protection: true
+
   extraVolumes:
     - name: oauth-cookie
       secret:
