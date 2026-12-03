@@ -23,6 +23,7 @@ kubernetes-mcp-server:
       args:
         - --provider=openshift
         - --http-address=:4180
+        - --https-address=
         - --upstream=http://127.0.0.1:8080
         - --openshift-service-account=in-cluster-openshift-mcp-server-kubernetes-mcp-server
         - --cookie-secret-file=/etc/proxy/secrets/session_secret
