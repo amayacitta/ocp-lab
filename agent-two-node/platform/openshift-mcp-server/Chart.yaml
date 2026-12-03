@@ -1,6 +1,6 @@
 apiVersion: v2
-name: openshift-mcp-server
-description: A Helm chart for deploying Longhorn in the cluster
+name: kubernetes-mcp-server
+description: A Helm chart for deploying Kubernetes MCP server in the cluster
 
 # A chart can be either an 'application' or a 'library' chart.
 #
