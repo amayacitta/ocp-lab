@@ -4,9 +4,13 @@ chart:
 openshift-mcp-server:
   ingress:
     enabled: true
-    ingressClassName: "openshift-default"
-    annotations: 
-      route.openshift.io/termination: edge
-    host: mcp-server.apps.rhocp01.aclab.uk
+    className: "openshift-default"
+    annotations: {}
+    host: "mcp-server.apps.rhocp01.aclab.uk"
+    path: /
+    pathType: ImplementationSpecific
+    termination: edge
+    hosts:
+      - "mcp-server.apps.rhocp01.aclab.uk"
     tls:
       secretName: mcp-server-tls-secret
