@@ -2,6 +2,8 @@ chart:
   enabled: true
 
 kubernetes-mcp-server:
+  openshift: true
+
   ingress:
     enabled: true
     className: "openshift-default"
