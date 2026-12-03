@@ -33,6 +33,7 @@ kubernetes-mcp-server:
         - --cookie-secure=true
         - --email-domain=*
         - '--openshift-sar={"namespace":"openshift-mcp-server","resource":"services","resourceName":"in-cluster-openshift-mcp-server-kubernetes-mcp-server","verb":"get"}'
+        - '--openshift-delegate-urls={"/":{"resource":"services","namespace":"openshift-mcp-server","resourceName":"in-cluster-openshift-mcp-server-kubernetes-mcp-server","verb":"get"}}'
         - --skip-auth-regex=^/healthz$
         - --pass-access-token
       ports:
@@ -76,4 +77,8 @@ kubernetes-mcp-server:
       - name: use-view-role
         roleRef:
           name: view
+          external: true
+      - name: use-auth-delegator-role
+        roleRef:
+          name: system:auth-delegator
           external: true
