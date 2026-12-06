@@ -29,10 +29,6 @@ docusaurus:
     tag: latest
     pullPolicy: IfNotPresent
 
-  # sealed secret `ghcr-pull` (kubernetes.io/dockerconfigjson) in this namespace
-  imagePullSecrets:
-    - name: ghcr-pull
-
   # Pod security: compatible with the OpenShift `restricted-v2` SCC
   # (no runAsUser/fsGroup set so the SCC assigns them).
   podSecurityContext:

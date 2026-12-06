@@ -16,7 +16,6 @@ spec:
           commonUpdateSettings:
             updateStrategy: newest-build
             allowTags: "regexp:^sha-[0-9a-f]+$"
-            pullSecret: pullsecret:openshift-gitops/ghcr-creds
       writeBackConfig:
         method: git
         gitConfig:
