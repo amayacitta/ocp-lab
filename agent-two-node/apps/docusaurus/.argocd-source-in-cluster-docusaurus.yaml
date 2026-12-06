@@ -1,0 +1,8 @@
+helm:
+  parameters:
+  - name: docusaurus.image.repository
+    value: ghcr.io/amayacitta/docusaurus
+    forcestring: true
+  - name: docusaurus.image.tag
+    value: sha-5eecfd0
+    forcestring: true
