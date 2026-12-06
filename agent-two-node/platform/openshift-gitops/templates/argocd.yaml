@@ -6,6 +6,8 @@ metadata:
   name: openshift-gitops
   namespace: openshift-gitops
 spec:
+  imageUpdater:
+    enabled: true
   rbac:
     defaultPolicy: ""
     policy: |

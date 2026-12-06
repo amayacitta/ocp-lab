@@ -1,0 +1,23 @@
+apiVersion: argocd-image-updater.argoproj.io/v1alpha1
+kind: ImageUpdater
+metadata:
+  name: docusaurus
+  namespace: openshift-gitops
+spec:
+  applicationRefs:
+    - namePattern: "in-cluster-docusaurus"
+      images:
+        - alias: docs
+          imageName: ghcr.io/amayacitta/docusaurus
+          manifestTargets:
+            helm:
+              name: docusaurus.image.repository
+              tag: docusaurus.image.tag
+          commonUpdateSettings:
+            updateStrategy: newest-build
+            allowTags: "regexp:^sha-[0-9a-f]+$"
+            pullSecret: pullsecret:openshift-gitops/ghcr-creds
+      writeBackConfig:
+        method: git
+        gitConfig:
+          branch: main
