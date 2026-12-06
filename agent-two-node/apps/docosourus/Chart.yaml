@@ -1,0 +1,9 @@
+apiVersion: v2
+name: docusaurus
+description: A wrapper helm chart for docusaurus
+type: application
+version: 0.0.1
+dependencies:
+  - name: docusaurus
+    version: 0.3.0
+    repository: oci://ghcr.io/amayacitta/helm-charts
