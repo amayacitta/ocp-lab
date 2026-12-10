@@ -4,5 +4,5 @@ helm:
     value: ghcr.io/amayacitta/docusaurus
     forcestring: true
   - name: docusaurus.image.tag
-    value: sha-5ed255d
+    value: sha-b6f5d04
     forcestring: true
